@@ -1,0 +1,36 @@
+# API Keys & Environment
+.env
+.env.local
+.env.production
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# FAISS Vector Index (auto-generated, large files)
+faiss_index/
+
+# Excel Data Files (client data - keep private)
+*.xlsx
+*.xls
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyc
+
+# Jupyter Notebooks Checkpoints
+.ipynb_checkpoints/
+
+# VS Code Settings
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
